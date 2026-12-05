@@ -8,6 +8,8 @@ import unittest
 from workspace_startup_safety import inspect_workspace
 
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 
 
